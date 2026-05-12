@@ -1,0 +1,16 @@
+# Data Processing
+pandas>=2.0.0
+
+# Kaggle API
+kaggle>=1.8.0
+
+# Database Connectivity
+sqlalchemy>=2.0.0
+pyodbc>=5.0.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Optional: For better notebook experience
+ipykernel>=6.0.0

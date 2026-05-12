@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+kaggle.json
+.kaggle/
+credentials/
+secrets/
+
+# Database / local outputs
+*.db
+*.sqlite
+*.sqlite3
+output/
+logs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
